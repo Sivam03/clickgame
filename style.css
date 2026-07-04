@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 500px;
+    height: 350px;
+    border: 2px solid black;
+    position: relative;
+    text-align: center;
+}
+
+#box{
+    width: 60px;
+    height: 60px;
+    background: blue;
+    position: absolute;
+    top: 80px;
+    left: 50px;
+}
